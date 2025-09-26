@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Weeknown Apps — Discover Better Apps</title>
+  <meta name="description" content="Weeknown Apps — curated, lightweight mobile apps to make your week smoother." />
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --accent:#7dd3fc;
+      --muted:#9aa7bf;
+      --glass: rgba(255,255,255,0.03);
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background: linear-gradient(180deg,#061021 0%, #071426 60%);
+      color:#e6eef8;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+    }
+    .container{max-width:980px;margin:48px auto;padding:24px}
+    header{display:flex;align-items:center;gap:16px}
+    .logo{
+      width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,#0ea5a9,#7dd3fc);
+      display:flex;align-items:center;justify-content:center;font-weight:700;color:#04263a;font-size:20px;
+      box-shadow:0 8px 30px rgba(13,42,52,0.45);
+    }
+    h1{margin:0;font-size:28px}
+    p.lead{color:var(--muted);margin-top:8px}
+    .hero{
+      display:grid;grid-template-columns:1fr 320px;gap:20px;margin-top:28px;align-items:center;
+    }
+    .card{background:var(--card);padding:20px;border-radius:12px;box-shadow:0 6px 24px rgba(2,6,23,0.6)}
+    .features{display:grid;gap:12px;margin-top:18px}
+    .feature{display:flex;gap:12px;align-items:flex-start}
+    .badge{width:44px;height:44px;border-radius:10px;background:var(--glass);display:flex;align-items:center;justify-content:center;font-weight:600}
+    .buttons{display:flex;gap:10px;margin-top:14px}
+    .btn{
+      display:inline-flex;align-items:center;gap:10px;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600;
+      background:linear-gradient(90deg,#0ea5a9 0%, #7dd3fc 100%);color:#012;box-shadow:0 8px 20px rgba(13,42,52,0.45)
+    }
+    .btn.secondary{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--accent);padding:10px 12px}
+    .phone{
+      background:linear-gradient(180deg, #051426, #08182a);padding:18px;border-radius:18px;text-align:center;
+      color:var(--muted);box-shadow: inset 0 1px 0 rgba(255,255,255,0.02), 0 12px 40px rgba(2,6,23,0.6);
+    }
+    .screenshot{width:260px;height:460px;border-radius:16px;background:linear-gradient(180deg,#022 0%, #013 100%);display:inline-block;overflow:hidden;position:relative}
+    .screenshot img{width:100%;height:100%;object-fit:cover;display:block}
+    footer{margin-top:30px;color:var(--muted);font-size:13px;text-align:center}
+    @media (max-width:880px){
+      .hero{grid-template-columns:1fr; }
+      .screenshot{margin:0 auto}
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div class="logo">Wk</div>
+      <div>
+        <h1>Weeknown Apps <small style="font-weight:600;color:var(--muted);font-size:14px;margin-left:8px">— curated for your week</small></h1>
+        <p class="lead">Small, fast mobile utilities and productivity apps that help you plan, track, and enjoy your week.</p>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div>
+        <div class="card">
+          <h2 style="margin:0 0 8px 0">Featured: Week Planner</h2>
+          <p style="margin:0;color:var(--muted)">A lightweight weekly planner with reminders, habit tracking and clean export to calendar.</p>
+
+          <div class="features">
+            <div class="feature">
+              <div class="badge">✓</div>
+              <div>
+                <strong>Offline-first</strong>
+                <div style="color:var(--muted)">No account required — your data stays on your device.</div>
+              </div>
+            </div>
+
+            <div class="feature">
+              <div class="badge">⚡</div>
+              <div>
+                <strong>Fast and small</strong>
+                <div style="color:var(--muted)">Under 5 MB installs and tiny memory footprint.</div>
+              </div>
+            </div>
+
+            <div class="feature">
+              <div class="badge">🔒</div>
+              <div>
+                <strong>Privacy-first</strong>
+                <div style="color:var(--muted)">No tracking, no ads, export your data anytime.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="buttons">
+            <!-- Primary download links (replace hrefs) -->
+            <a class="btn" href="https://apps.apple.com/" target="_blank" rel="noopener noreferrer">
+              <!-- simple icon -->
+              <span> App Store</span>
+            </a>
+            <a class="btn" href="https://play.google.com/" target="_blank" rel="noopener noreferrer">
+              <span>Google Play</span>
+            </a>
+
+            <!-- Link to the web landing / real site -->
+            <a class="btn secondary" href="https://www.weeknownapps.example/" target="_blank" rel="noopener noreferrer">Visit Weeknown Website</a>
+          </div>
+        </div>
+
+        <div style="margin-top:12px;color:var(--muted);font-size:14px">
+          <strong>Website name / link shown above:</strong> <br />
+          <a href="https://www.weeknownapps.example/" target="_blank" rel="noopener noreferrer" style="color:var(--accent)">www.weeknownapps.example</a>
+          <div style="margin-top:6px">(Replace the example link with your real domain.)</div>
+        </div>
+      </div>
+
+      <aside class="phone card">
+        <div style="font-weight:700;margin-bottom:12px">Weeknown — Preview</div>
+        <div class="screenshot">
+          <!-- Replace with real screenshot image path -->
+          <img src="https://via.placeholder.com/260x460.png?text=Weeknown+Preview" alt="Weeknown app preview screenshot" />
+        </div>
+        <div style="margin-top:12px;font-size:13px;color:var(--muted)">Tap the store buttons to download or visit the website link for more info.</div>
+      </aside>
+    </section>
+
+    <footer>
+      © <span id="year"></span> Weeknown Apps — Built with care • <a href="#" style="color:var(--accent)">Privacy</a> • <a href="#" style="color:var(--accent)">Terms</a>
+    </footer>
+  </main>
+
+  <script>
+    // small nicety: set copyright year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
